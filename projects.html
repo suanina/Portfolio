@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Sunaina's Portfolio</title>
+    <link rel="icon" href="pic1.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!--==================================NAVBAR=================================-->
+
+    <div id="header">
+      <div class="container">
+        <nav>
+          <h1 class="logo">SUNAINA</h1>
+          <ul id="sidemenu">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+          </ul>
+          <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+      </div>
+    </div>
+
+    <!--==================================PROJECTS=====================================-->
+
+    <div class="pro">
+      <h1>Projects</h1>
+    </div>
+    <div class="projects">
+      <div class="small">
+        <img src="image14.jpg" alt="Pic" />
+        <h3>Weather App</h3>
+        <img src="image15.png" alt="Pic" />
+        <h3>Virtual Assistant</h3>
+      </div>
+
+      <div class="small1">
+        <img src="image16.jpg" alt="Pic" />
+        <h3>Amazon Clone</h3>
+        <img src="image17.jpg" alt="Pic" />
+        <h3>ToDo App</h3>
+      </div>
+
+      <div class="small2">
+        <img src="image18.jpg" alt="Pic" />
+        <h3>Myntra Clone</h3>
+        <img src="image19.jpg" alt="Pic" />
+        <h3>Bharat App</h3>
+      </div>
+    </div>
+
+    <!--==================================COPYRIGHT===================================-->
+
+    <div class="copyright">
+      <p>Copyright &copy; Sunaina</p>
+    </div>
+
+    <script>
+      var sidemeu = document.getElementById("sidemenu");
+
+      function openmenu() {
+        sidemeu.style.right = "0";
+      }
+
+      function closemenu() {
+        sidemeu.style.right = "-150px";
+      }
+    </script>
+  </body>
+</html>

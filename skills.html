@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Sunaina's Portfolio</title>
+    <link rel="icon" href="pic1.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!--==================================NAVBAR=================================-->
+
+    <div id="header">
+      <div class="container">
+        <nav>
+          <h1 class="logo">SUNAINA</h1>
+          <ul id="sidemenu">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+          </ul>
+          <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+      </div>
+    </div>
+
+    <!--==================================SKILLS====================================-->
+
+    <div class="skil">
+      <h1>Skills</h1>
+    </div>
+
+    <div class="skills">
+      <img class="aarav" src="image5.png" alt="HTML" />
+      <img class="aarav1" src="image6.png" alt="CSS" />
+      <img class="aarav2" src="image7.png" alt="JAVASCRIPT" />
+      <img class="aarav3" src="image8.png" alt="REACT" />
+      <img class="aarav4" src="image9.png" alt="REDUX" />
+      <img class="aarav5" src="image10.jpg" alt="BOOTSTRAP" />
+      <img class="aarav6" src="image11.png" alt="GIT" />
+      <img class="aarav7" src="image13.png" alt="GITHUB" />
+    </div>
+
+    <!--==================================COPYRIGHT===================================-->
+
+    <div class="copyright">
+      <p>Copyright &copy; Sunaina</p>
+    </div>
+
+    <script>
+      var sidemeu = document.getElementById("sidemenu");
+
+      function openmenu() {
+        sidemeu.style.right = "0";
+      }
+
+      function closemenu() {
+        sidemeu.style.right = "-150px";
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,671 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    background: black;
+    color: #fff;
+}
+.container{
+    padding: 10px 5%;
+}
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+.logo{
+    font-size: xx-large;
+    font-weight: bolder;
+    color: rgb(243, 243, 6);
+}
+nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin: 10px 20px;
+}
+nav ul li a{
+    color: #fff;
+    text-decoration: none;
+    font-size: larger;
+    position: relative;
+}
+nav ul li a::after{
+    content: '';
+    width: 0;
+    height: 3px;
+    background: rgb(243, 243, 6);
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    transition: 0.5s;
+}
+nav ul li a:hover::after{
+    width: 100%;
+}
+nav .fa-solid{
+    display: none;
+}
+
+/*==============================HOME================================ */
+
+.home{
+    display: flex;
+    margin-top: 5%;
+}
+.container1{
+    margin-top: 10%;
+    margin-left: 5%;
+    font-size: xx-large;
+    font-weight: bolder;
+}
+.seperate{
+    display: flex;
+    flex-direction: row;
+  }
+  .sepe{
+    color: yellow;
+    margin: 0px 0px 15px 15px;
+  }
+  .container2{
+    width: 50vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 10%;
+  }
+  .container2 img{
+    /* margin-left: 45%; */
+  }
+
+  /*===============================ABOUT=================================*/
+
+  .sun{
+    margin-top: 5%;
+    margin-left: 5%;
+    font-size: larger;
+    font-weight: bolder;
+  }
+  .suna{
+    margin-top: 5%;
+    margin-left: 5%;
+  }
+  .sunai{
+    margin-top: 2%;
+    margin-left: 5%;
+    margin-right: 5%;
+    font-size: 20px;
+  }
+
+  /*====================================SERVICE===================================*/
+
+  .serv{
+    margin-top: 5%;
+    margin-left: 5%;
+    font-size: larger;
+    font-weight: bolder;
+  }
+  .service{
+    width: 70vw;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    margin-top: 5%;
+  }
+  .container3{
+    color: white;
+    background-color: rgb(29, 29, 29);
+    width: 33%;
+    height: 45vh;
+    transition: 1s;
+  }
+  .container3 p{
+    margin: 0px 0px 0px 20px;
+  }
+    .container3 h2{
+    margin: 0px 0px 0px 20px;
+  }
+  .container3 a{
+    margin: 0px 0px 0px 20px;
+  }
+  .container3 img{
+    margin: 20px;
+    height: 30px;
+    width: 30px;
+  }
+  .container3:hover{
+    background-color: rgb(191, 27, 40);
+    transform: scale(1.2);
+    z-index: 2;
+  }
+  .container4{
+    color: white;
+    background-color: rgb(29, 29, 29);
+     width: 33%;
+    height: 45vh;
+    transition: 1s;
+  }
+  .container4 p{
+    margin: 0px 0px 0px 20px;
+  }
+  .container4 h2{
+    margin: 0px 0px 0px 20px;
+  }
+  .container4 a{
+    margin: 0px 0px 0px 20px;
+  }
+  .container4 img{
+    margin: 20px;
+    height: 30px;
+    width: 30px;
+  }
+  .container4:hover{
+    background-color: rgb(191, 27, 40);
+    transform: scale(1.2);
+    z-index: 2;
+  }
+
+  /*========================================SKILLS====================================*/
+
+  .skil{
+    color: white;
+    font-weight: bolder;
+   font-size: larger;
+   margin-left: 5%;
+   margin-top: 5%;
+  }
+  
+  .skills img{
+    height: 150px;
+    width: 150px;
+    margin-top: 5%;
+    margin-left: 5%;
+  }
+  .aarav{
+        transition: 1s;
+  }
+  .aarav:hover{
+    background-color: rgb(191, 27, 40);
+    transform: scale(1.2);
+    z-index: 2;
+  }
+  .aarav1{
+        transition: 1s;
+  }
+  .aarav1:hover{
+    background-color: rgb(191, 27, 40);
+    transform: scale(1.2);
+    z-index: 2;
+  }
+  .aarav2{
+        transition: 1s;
+  }
+  .aarav2:hover{
+    background-color: rgb(191, 27, 40);
+    transform: scale(1.2);
+    z-index: 2;
+  }
+  .aarav3{
+        transition: 1s;
+  }
+  .aarav3:hover{
+    background-color: rgb(191, 27, 40);
+    transform: scale(1.2);
+    z-index: 2;
+  }
+  .aarav4{
+        transition: 1s;
+  }
+  .aarav4:hover{
+    background-color: rgb(191, 27, 40);
+    transform: scale(1.2);
+    z-index: 2;
+  }
+  .aarav5{
+        transition: 1s;
+  }
+  .aarav5:hover{
+    background-color: rgb(191, 27, 40);
+    transform: scale(1.2);
+    z-index: 2;
+  }
+  .aarav6{
+        transition: 1s;
+  }
+  .aarav6:hover{
+    background-color: rgb(191, 27, 40);
+    transform: scale(1.2);
+    z-index: 2;
+  }
+  .aarav7{
+        transition: 1s;
+  }
+  .aarav7:hover{
+    background-color: rgb(191, 27, 40);
+    transform: scale(1.2);
+    z-index: 2;
+  }
+
+  /*===================================PROJECTS======================================*/
+  .pro{
+    margin-left: 5%;
+    margin-top: 5%;
+    color: white;
+    font-size: large;
+  }
+.projects{
+    display: flex;
+    justify-content:space-evenly;
+    margin-right: 0;
+  }
+  .small img{
+    height: 150px;
+    width: 150px;
+    margin-top: 15%;
+  }
+  .small h3{
+    color: white;
+    color: rgb(240, 240, 137);
+  }
+  .small1 img{
+    height: 150px;
+    width: 150px;
+    margin-top: 15%;
+  }
+  .small1 h3{
+    color: white;
+    color: rgb(240, 240, 137);
+  }
+  .small2 img{
+    height: 150px;
+    width: 150px;
+    margin-top: 15%;
+  }
+  .small2 h3{
+    color: white;
+    color: rgb(240, 240, 137);
+  }
+
+ /*=======================================CONTACT==========================================*/
+
+ .cont{
+    color: white;
+    margin-top: 5%;
+    margin-left: 5%;
+    font-size: larger;
+    font-weight: bolder;
+  }
+  #contact{
+    display: flex;
+    margin-left: 5%;
+    justify-content: center;
+    margin-top: 5%;
+  }
+  .box1 p i{
+    color: #07b0ff;
+    margin-top: 5%;
+    font-size: 30px;
+  }
+  .box6 p i{
+    color: #53fa61;
+    margin-top: 4%;
+    font-size: 30px;
+  }
+  .box1 p{
+    color: white;
+    margin-left: 10%;
+  }
+  .box6 p{
+    color: white;
+    margin-left: 10%;
+    margin-top: 7%;
+  }
+  .bigger3{
+    margin-top: 15%;
+  }
+  .box4 a i{
+    color: yellow;
+    margin-top: 5%;
+    font-size: 50px;
+  }
+  .box2 a i{
+    color: rgb(46, 46, 218);
+    margin-top: 2%;
+    font-size: 50px;
+    margin-left: 9%;
+  }
+  .box3 a i{
+    color: red;
+    margin-top: 2%;
+    margin-left: 9%;
+    font-size: 50px;
+  }
+  .box7{
+    margin-left: 10%;
+    margin-top: 3%;
+  }
+  .box8{
+    margin-left: 10%;
+    margin-top: 3%;
+  }
+  .box9{
+    margin-left: 10%;
+    margin-top: 3%;
+  }
+  .box10{
+    margin-left: 10%;
+    margin-top: 3%;
+  }
+  .box12{
+    margin-left: 10%;
+    margin-top: 3%;
+  }
+  .box13{
+    margin-left: 10%;
+    margin-top: 3%;
+  }
+  .box7 input{
+    height: 25px;
+    /* width: 500px; */
+    font-size: larger;
+    color: white;
+    background-color: rgb(66, 65, 65);
+  }
+  .box8 input{
+    height: 30px;
+    width: 600px;
+    font-size: larger;
+    color: white;
+    background-color: rgb(66, 65, 65);
+  }
+  .box9 input{
+    height: 150px;
+    width: 600px;
+    font-size: larger;
+    background-color: rgb(66, 65, 65);
+    color: white;
+  }
+   .box10 input{
+    height: 40px;
+    width: 200px;
+    font-size: larger;
+    background-color: rgb(66, 65, 65);
+    color: white;
+  }
+  .box12 input{
+    height: 25px;
+    width: 300px;
+    font-size: larger;
+    background-color: rgb(66, 65, 65);
+    color: white;
+  } 
+  .box13 input{
+    height: 35px;
+    width: 120px;
+    font-size: larger;
+    background-color: rgb(66, 65, 65);
+    color: white;
+    background: #ff004f;
+    
+  }
+  #bigger{
+    width: 30%
+  }
+  #bigger1{
+    font-size: x-large;
+    width: 70%;
+  }
+  .btn{
+    display: inline-block;
+    background: #ff004f;
+  }
+  .box20 a{
+    margin-left: 10%;
+    margin-top: 8%;
+    font-size: x-large;
+    height: 30px;
+    width: 150px;
+    color: white;
+    text-decoration: none;
+  }
+
+  /*=======================================COPYRIGHT=====================================*/
+
+  .copyright{
+    width: 100%;
+    text-align: center;
+    font-size: large;
+    padding: 25px 0;
+    background: #262626;
+    font-weight: 300;
+    margin-top: 10px;
+    color: white;
+  }
+  .box4{
+    color: white;
+    margin-left: 9%;
+    margin-top: 5%;
+    font-size: larger;
+  }
+
+/*=======================================RESPONSIVE EFFECT=========================================*/
+
+/*===-----------------------NAVBAR-----------------------------======*/
+
+@media only screen and (max-width: 850px){
+    nav .fa-solid{
+    display: block;
+    font-size: 25px;
+}
+nav ul{
+    background: #ff004f;
+    position: fixed;
+    top: 0;
+    right: -150px;
+    width: 150px;
+    height: 100vh;
+    padding-top: 50px;
+    z-index: 2;
+    transition: right 0.5s;
+}
+nav ul li{
+    display: block;
+    margin: 25px;
+}
+nav ul .fa-solid{
+    position: absolute;
+    top: 25px;
+    left: 25px;
+    cursor: pointer;
+}
+}
+
+/*===-----------------------HOME-----------------------------======*/
+
+@media only screen and (max-width: 850px){
+    .home{
+      flex-direction: column;
+    }
+    .container1{
+      font-size: larger;
+      margin-top: 15vh;
+    }
+    .container2 img{
+      margin-left: 15%;
+      height: 60vh;
+    }
+}
+
+/*===-----------------------ABOUT-----------------------------======*/
+
+@media only screen and (max-width: 850px){
+  .sunai{
+    font-size: 18px;
+  }
+  .sun{
+    margin-top: 10%;
+  }
+  .About{
+    margin-top: 15%;
+  }
+}
+
+/*===-----------------------Skil-----------------------------======*/
+
+@media only screen and (max-width: 850px){
+  .skil{
+    margin-top: 15%;
+  }
+  .skills{
+    margin-top: 10%;
+  }
+}
+
+/*===-----------------------SERVICES-----------------------------======*/
+
+@media only screen and (max-width: 850px){
+  .serv{
+    margin-top: 10%;
+  }
+  .service{
+    margin-top: 15%;
+  }
+  .container3{
+    width: 300px;
+    height: 45vh;
+  }
+  .container4{
+    width: 300px;
+    height: 45vh;
+    margin-top: 5%;
+  }
+   .service{
+    flex-direction: column;
+   }
+}
+
+/*===-----------------------PROJECTS-----------------------------======*/
+ 
+@media only screen and (max-width: 850px){
+ .small img{
+    height: 100px;
+    width: 100px;
+    margin-top: 15%;
+  }
+  .small h3{
+    font-size: 15px;
+  }
+  .small1 img{
+    height: 100px;
+    width: 100px;
+    margin-top: 15%;
+  }
+  .small1 h3{
+    font-size: 15px;
+  }
+  .small2 img{
+    height: 100px;
+    width: 100px;
+    margin-top: 15%;
+  }
+  .small2 h3{
+    font-size: 15px;
+  }
+  .pro{
+    margin-top: 20%;
+  }
+  .projects{
+    margin-top: 10%;
+  }
+}
+
+/*======================================CONTACT======================================*/
+
+@media only screen and (max-width: 850px){
+  #contact{
+    flex-direction: column;
+  }
+  .cont{
+    margin-top: 20%;
+  }
+  #bigger{
+    margin-top: 15%;
+  }
+  .bigger3{
+    display: flex;
+  }
+  #bigger1{
+    margin-top: 25%;
+  }
+  .box7{
+    margin-left: 5%;
+    margin-top: 2%;
+  }
+  .box8{
+    margin-left: 5%;
+    margin-top: 2%;
+  }
+  .box9{
+    margin-left: 5%;
+    margin-top: 2%;
+  }
+  .box10{
+    margin-left: 5%;
+    /* margin-top: 2%; */
+  }
+  .box12{
+    margin-left: 5%;
+    margin-top: 2%;
+  }
+  .box13{
+    margin-left: 5%;
+    margin-top: 2%;
+  } 
+  .box7 input{
+    height: 25px;
+    width: 150px;
+    font-size: 20px;
+    color: white;
+    background-color: rgb(66, 65, 65);
+  }
+  .box8 input{
+    height: 25px;
+    width:  200px;
+    font-size: 20px;
+    color: white;
+    background-color: rgb(66, 65, 65);
+  }
+  .box9 input{
+    height: 150px;
+    width: 300px;
+    font-size: 20px;
+    background-color: rgb(66, 65, 65);
+    color: white;
+  }
+   .box10 input{
+    height: 25px;
+    width: 150px;
+    font-size: 20px;
+    background-color: rgb(66, 65, 65);
+    color: white;
+  }
+  .box12 input{
+    height: 25px;
+    width: 150px;
+    font-size: 20px;
+    background-color: rgb(66, 65, 65);
+    color: white;
+  } 
+  .box13 input{
+    height: 35px;
+    width: 120px;
+    font-size: larger;
+    background-color: rgb(66, 65, 65);
+    color: white;
+    background: #ff004f;
+    
+  }
+}
+

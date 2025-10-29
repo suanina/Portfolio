@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Sunaina's Portfolio</title>
+    <link rel="icon" href="pic1.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!--==================================NAVBAR=================================-->
+
+    <div id="header">
+      <div class="container">
+        <nav>
+          <h1 class="logo">SUNAINA</h1>
+          <ul id="sidemenu">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+          </ul>
+          <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+      </div>
+    </div>
+
+    <!--=================================ABOUT=====================================-->
+
+    <div class="sun">
+      <h1>About</h1>
+    </div>
+
+    <div class="About">
+        <div class="suna">
+            <img src="image2.jpg" alt="">
+        </div>
+
+        <div class="sunai">
+            <h3>Hello there..</h3><br>
+            <p>I’m a Front-End Developer. As a budding Bachelor's of Computer Application from Indira Gandhi National Open University, Delhi, my academic journey had culminated in December 2024. Currently, I am applying theoretical knowledge to real-world applications, notably through my role as a Web Developer for the weather app project, where I focus on front-end development using HTML, CSS, and JavaScript. I  want to work in startup environments where I’ll learn to move quickly, adapt to new challenges, and find the most effective ways to get things done. <br>A front-end developer builds the front-end portion of websites and web applications—the part that users see and interact with. A front-end developer creates websites and applications using web languages such as HTML, CSS, and JavaScript that allow users to access and interact with the site or app. When you visit a website, the design elements you see were created by a front-end developer.<br><br>
+
+            <h3>I'm fimiliar with HTML, CSS, JACASCIPT, REACT, REDUX , BOOTSTRAP, GIT, GITHUB and learning more technologies</h3>
+            </p>
+        </div>
+    </div>
+
+    <!--==================================COPYRIGHT===================================-->    
+
+    <div class="copyright">
+      <p>Copyright &copy; Sunaina</p>
+    </div>
+
+
+
+    <script>
+      var sidemeu = document.getElementById("sidemenu");
+
+      function openmenu() {
+        sidemeu.style.right = "0";
+      }
+
+      function closemenu() {
+        sidemeu.style.right = "-150px";
+      }
+    </script>
+  </body>
+</html>

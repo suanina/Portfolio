@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Sunaina's Portfolio</title>
+    <link rel="icon" href="pic1.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!--==================================NAVBAR=================================-->
+
+    <div id="header">
+      <div class="container">
+        <nav>
+          <h1 class="logo">SUNAINA</h1>
+          <ul id="sidemenu">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+          </ul>
+          <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+      </div>
+    </div>
+
+    <!--====================================SERVICE========================================-->
+
+    <div class="serv">
+      <h1>My Services</h1>
+    </div>
+
+    <div class="service">
+      <div class="container3">
+        <img src="image3.jpg" alt="Pic" /><br /><br />
+        <h2>Web Developer</h2>
+        <br />
+        <p>
+          I'm a Web Developer, and i Provide a serives of designing a website
+          that seeks and built a solution that can best fulfill the client's
+          unique business goals.
+        </p>
+        <br />
+        <a href="Learn more">Learn More</a>
+      </div>
+
+      <div class="container4">
+        <img src="image4.png" alt="Pic" /><br /><br />
+        <h2>UI/UX Design</h2>
+        <br />
+        <p>
+          In digital design, user interface (UI) refers to the interactivity,
+          look, and feel of a product screen or web page, while user experience
+          (UX) covers a user's overall experience with the product or website.
+        </p>
+        <br />
+        <a href="Learn more">Learn More</a>
+      </div>
+    </div>
+
+    <!--==================================COPYRIGHT===================================-->
+
+    <div class="copyright">
+      <p>Copyright &copy; Sunaina</p>
+    </div>
+
+    <script>
+      var sidemeu = document.getElementById("sidemenu");
+
+      function openmenu() {
+        sidemeu.style.right = "0";
+      }
+
+      function closemenu() {
+        sidemeu.style.right = "-150px";
+      }
+    </script>
+  </body>
+</html>

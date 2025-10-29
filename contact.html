@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Sunaina's Portfolio</title>
+    <link rel="icon" href="pic1.png" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!--==================================NAVBAR=================================-->
+
+    <div id="header">
+      <div class="container">
+        <nav>
+          <h1 class="logo">SUNAINA</h1>
+          <ul id="sidemenu">
+            <li><a href="home.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="service.html">Service</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <i class="fa-solid fa-xmark" onclick="closemenu()"></i>
+          </ul>
+          <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+        </nav>
+      </div>
+    </div>
+
+    <!--=================================CONTACT===================================-->
+
+    <div class="cont">
+      <h1>Contact</h1>
+    </div>
+    <div id="contact">
+      <div id="bigger">
+        <div class="box1">
+          <p><i class="fa-solid fa-paper-plane"></i> singhsunaina@gmail.com</p>
+        </div>
+
+        <div class="box6">
+          <p><i class="fa-solid fa-phone"></i>8076487297</p>
+        </div>
+
+        <div class="bigger3">
+          <div class="box4">
+            <a
+              href="https://www.snapchat.com/add/naina_ruka25?share_id=8tNfaZVfFPY&locate=en-IN"
+              ><i class="fa-brands fa-square-snapchat"></i
+            ></a>
+          </div>
+
+          <div class="box2">
+            <a
+              href="https://www.linkedin.com/in/sunaina-singh-58735019b?utm_soource=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
+            >
+              <i class="fa-brands fa-linkedin"></i>
+            </a>
+          </div>
+
+          <div class="box3">
+            <a
+              href="https://www.instagram.com/sunaina_123_singh?igsh=MjN5c2W1Ym02YXJw&utm_source=ig_contact_invite"
+              ><i class="fa-brands fa-square-instagram"></i
+            ></a>
+          </div>
+          <br />
+        </div>
+        <div class="box20">
+          <a href="resume.pdf" class="btn" download="">Download CV</a>
+        </div>
+      </div>
+
+      <div id="bigger1">
+        <div class="box7">
+          <input type="text" placeholder="Your Name" />
+          <label for="name"></label><br />
+        </div>
+
+        <div class="box8">
+          <input type="email" placeholder="Your Email" />
+          <label for="name1"></label><br />
+        </div>
+
+        <div class="box9">
+          <input type="textarea" placeholder="Your Message" />
+          <label for="name2"></label><br />
+        </div>
+
+        <div class="box10">
+          <input type="date" placeholder="Your Date of Birth" />
+          <label for="name3"></label><br />
+        </div>
+
+        <div class="box12">
+          <input type="number" placeholder="Your Number" />
+          <label for="name5"></label><br />
+        </div>
+
+        <div class="box13">
+          <input type="submit" />
+          <label for="name6"></label>
+        </div>
+      </div>
+    </div>
+
+    <!--==================================COPYRIGHT===================================-->
+
+    <div class="copyright">
+      <p>Copyright &copy; Sunaina</p>
+    </div>
+
+    <script>
+      var sidemeu = document.getElementById("sidemenu");
+
+      function openmenu() {
+        sidemeu.style.right = "0";
+      }
+
+      function closemenu() {
+        sidemeu.style.right = "-150px";
+      }
+    </script>
+  </body>
+</html>
